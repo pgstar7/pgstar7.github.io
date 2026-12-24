@@ -1,0 +1,69 @@
+@font-face { font-family: "Mochiy Pop One"; src: url(fonts/mochiy-pop-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Zen Maru Gothic"; font-weight: 500; src: url(fonts/zen-maru-gothic-500.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Zen Maru Gothic"; font-weight: 700; src: url(fonts/zen-maru-gothic-700.woff2) format("woff2"); font-display: swap; }
+:root {
+  color-scheme: light;
+  --ink: #1f2a6b;
+  --pink: #ffb3d4;
+  --yellow: #ffe15c;
+  --gutter: max(20px, calc((100vw - 1100px) / 2));
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: #fff; color: var(--ink); font: 500 18px/1.7 "Zen Maru Gothic", "Trebuchet MS", sans-serif; overflow-x: clip; }
+main { flex: 1; }
+h1, h2, h3 { font-family: "Mochiy Pop One", "Trebuchet MS", sans-serif; font-weight: 400; line-height: 1.2; margin: 0 0 .6em; }
+h2 { font-size: clamp(26px, 4vw, 36px); }
+h3 { font-size: 24px; }
+p { margin: 0 0 1em; }
+a { color: inherit; font-weight: 700; text-underline-offset: 4px; }
+:focus-visible { outline: 4px solid #ff4f9a; outline-offset: 3px; }
+.todo { text-decoration: underline dashed 1.5px; text-underline-offset: .28em; }
+
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding: 12px var(--gutter); }
+.logo { font: 400 24px/44px "Mochiy Pop One", sans-serif; text-decoration: none; }
+nav { display: flex; gap: 6px; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; text-decoration: none; }
+nav a:hover { background: #dceeff; }
+nav a[aria-current] { background: var(--ink); color: #fff; }
+
+.hero { position: relative; background: #7cc4ff; overflow: hidden; }
+.sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+.inner { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px; align-items: center; padding: 40px var(--gutter) 56px; }
+.hero h1 { margin: 0 0 .2em; font-size: clamp(44px, 8vw, 88px); color: #fff; text-shadow: 0 5px 0 var(--ink); }
+.hero p { font-size: 22px; font-weight: 700; }
+.star { display: block; width: 100%; height: auto; max-height: 480px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 14px; margin: 24px 0 0; }
+.button { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; background: var(--yellow); border: 3px solid var(--ink); border-radius: 28px; box-shadow: 0 5px 0 var(--ink); text-decoration: none; font-size: 18px; }
+.button.pink { background: var(--pink); }
+.button:hover { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
+
+.newest, .pinkband { padding: 56px var(--gutter); }
+.newest p { max-width: 36em; }
+.pinkband { background: var(--pink); }
+.pinkband p { margin: 32px 0 0; }
+.top { padding: 48px var(--gutter); }
+.top h1 { margin: 0; font-size: clamp(38px, 6vw, 60px); }
+.yellow { background: var(--yellow); }
+.pink { background: var(--pink); }
+
+.stories { padding: 48px 20px; }
+.stories article { max-width: 640px; margin: 0 auto; padding-bottom: 40px; font-size: 20px; }
+.stories article + article { padding-top: 40px; border-top: 4px dotted #9ccbff; }
+
+.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 32px; }
+.gallery { padding: 56px var(--gutter); background: #dceeff; }
+figure { margin: 0; padding: 14px 14px 0; background: #fff; border: 3px solid var(--ink); border-radius: 6px; transform: rotate(-1.2deg); }
+figure:nth-child(even) { transform: rotate(1deg); }
+figure img { display: block; width: 100%; height: auto; }
+.empty { display: grid; place-items: center; aspect-ratio: 4 / 3; background: #eef6ff; border: 2px dashed #6d8fd0; }
+figcaption { padding: 12px 0; text-align: center; font-weight: 700; }
+
+footer { padding: 20px var(--gutter); background: var(--ink); color: #fff; }
+footer p { margin: 0; }
+
+@media (max-width: 640px) {
+  nav a { padding: 0 12px; }
+  .twinkle { display: none; }
+  .frames { grid-template-columns: minmax(0, 1fr); }
+  .inner { grid-template-columns: minmax(0, 1fr); padding-block: 28px 32px; }
+}
