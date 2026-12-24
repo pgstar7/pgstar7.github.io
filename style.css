@@ -38,6 +38,8 @@ nav a[aria-current] { background: var(--ink); color: #fff; }
 .button.pink { background: var(--pink); }
 .button:hover { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
 
+.artist { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px 56px; align-items: center; padding: 28px var(--gutter) 56px; }
+.artist h2 { margin: 0; font-size: clamp(40px, 7vw, 72px); text-align: center; }
 .newest, .pinkband { padding: 56px var(--gutter); }
 .newest p { max-width: 36em; }
 .pinkband { background: var(--pink); }
@@ -86,5 +88,6 @@ footer p { margin: 0; }
   .frames, .gallery { grid-template-columns: minmax(0, 1fr); }
   figure { --edge: 18px; }
   figure img { padding: 4%; }
+  .artist { grid-template-columns: minmax(0, 1fr); }
   .inner { grid-template-columns: minmax(0, 1fr); padding-block: 28px 32px; }
 }
