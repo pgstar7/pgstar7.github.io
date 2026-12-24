@@ -74,6 +74,21 @@ figure::before { content: ""; display: block; height: 44px; margin: 0 auto -3px;
   background-size: 20px 20px; background-repeat: no-repeat;
 }
 figure img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 5; object-fit: contain; padding: 5%; background: #fff; border: 3px solid var(--ink); }
+/* Pointing at a frame lifts it and swings it once from its nail. The string and the frame turn around the same point. frames.js adds .swing. */
+figure::before { transform-origin: 50% 9px; }
+.art { transform-origin: 50% -32px; transition: box-shadow .3s; }
+@media (hover: hover) {
+  figure:hover .art { box-shadow: 0 18px 20px rgb(31 42 107 / .32); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  figure::before, .art { transition: scale .3s, box-shadow .3s; }
+  .swing::before, .swing .art { scale: 1.02; animation: swing 1.8s ease-in-out; }
+  .swing .art { box-shadow: 0 18px 20px rgb(31 42 107 / .32); }
+  @media (hover: hover) {
+    figure:hover::before, figure:hover .art { scale: 1.02; }
+  }
+}
+@keyframes swing { 15% { rotate: 1.8deg; } 38% { rotate: -1.4deg; } 60% { rotate: .8deg; } 80% { rotate: -.4deg; } }
 figcaption { padding: 22px 8px 0; text-align: center; }
 figcaption h2 { margin: 0 0 .25em; font-size: 26px; }
 figcaption h3 { margin: 0; font-size: 20px; }
