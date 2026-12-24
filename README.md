@@ -6,6 +6,8 @@ A small site for stories and drawings. It is plain HTML and CSS with no build st
 - `stories.html`: one `<article>` per story
 - `drawings.html`: one `<figure>` per picture
 
+The "Last updated" date in the footer changes by itself each time the site is published (`updated.js`).
+
 Text marked `class="todo"` is a placeholder.
 
 ## Add a picture
