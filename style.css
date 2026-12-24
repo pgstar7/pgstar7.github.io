@@ -53,7 +53,7 @@ nav a[aria-current] { background: var(--ink); color: #fff; }
 
 .frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 48px; padding: 32px var(--gutter) 72px; background: #dceeff; }
-.gallery figure:first-child { grid-column: 1 / -1; width: 100%; max-width: 780px; margin-inline: auto; }
+.gallery figure:first-child, .gallery figure:last-child:nth-child(even) { grid-column: 1 / -1; width: 100%; max-width: 780px; margin-inline: auto; }
 
 /* Picture frames: a string and nail, a painted frame with corner stars, then a white mat. */
 figure { --light: #ffe98a; --mid: #ffc93c; --dark: #e79a12; --edge: 22px; margin: 0; }
@@ -71,7 +71,7 @@ figure::before { content: ""; display: block; height: 44px; margin: 0 auto -3px;
   background: var(--star) left top, var(--star) right top, var(--star) left bottom, var(--star) right bottom;
   background-size: 20px 20px; background-repeat: no-repeat;
 }
-figure img { display: block; width: 100%; height: auto; padding: 5%; background: #fff; border: 3px solid var(--ink); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 5; object-fit: contain; padding: 5%; background: #fff; border: 3px solid var(--ink); }
 figcaption { padding: 22px 8px 0; text-align: center; }
 figcaption h2 { margin: 0 0 .25em; font-size: 26px; }
 figcaption h3 { margin: 0; font-size: 20px; }

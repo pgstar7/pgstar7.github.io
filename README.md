@@ -13,7 +13,7 @@ Text marked `class="todo"` is a placeholder.
 ## Add a picture
 
 1. Put the picture file in a folder named `images`.
-2. In `drawings.html`, copy one of the `<figure>` blocks and change the file name, size, title and description. Its class sets the frame color: `gold`, `teal` or `rose`.
+2. In `drawings.html`, copy one of the `<figure>` blocks and change the file name, size, title and description. Put the newest picture first. Its class sets the frame color: `gold`, `teal` or `rose`.
 3. To show it on the home page too, change one of the three pictures in `index.html`.
 
 This site and this repository are public. Leave out real names, schools, places and contact details, and check that signatures or writing in a picture don't show them. A photo of a drawing can carry the location where it was taken, so use a scan or a screenshot of the photo instead.
