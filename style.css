@@ -21,6 +21,7 @@ a { color: inherit; font-weight: 700; text-underline-offset: 4px; }
 
 header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding: 12px var(--gutter); }
 .logo { font: 400 24px/44px "Mochiy Pop One", sans-serif; text-decoration: none; }
+.star-word { width: 1.15em; height: 1.15em; margin-left: -.12em; vertical-align: -.2em; }
 nav { display: flex; gap: 6px; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; text-decoration: none; }
 nav a:hover { background: #dceeff; }
